@@ -1,4 +1,4 @@
-# 👋 Привет, я RomanVanzhula
+# 👋 Привет, я Роман
 
 ### AI Trainer | Prompt Engineer | Data Annotator | Переводчик
 
